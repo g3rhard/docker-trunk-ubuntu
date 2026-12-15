@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
-FROM public.ecr.aws/ubuntu/ubuntu:resolute@sha256:51c73e2050b35e6f280a3dc97094b0f511ff56ae62f1cf008e3796626555ac89 AS trunk-installer
+FROM public.ecr.aws/ubuntu/ubuntu:resolute@sha256:b9cc851925f944293bc482b65ac026c8aac7cb8deec319604f62bf1d4728a43f AS trunk-installer
 
   ENV DEBIAN_FRONTEND=noninteractive
 
@@ -17,7 +17,7 @@ FROM public.ecr.aws/ubuntu/ubuntu:resolute@sha256:51c73e2050b35e6f280a3dc97094b0
       chmod 0755 /tmp/trunk-installer && \
       /tmp/trunk-installer --version
 
-FROM public.ecr.aws/ubuntu/ubuntu:resolute@sha256:51c73e2050b35e6f280a3dc97094b0f511ff56ae62f1cf008e3796626555ac89
+FROM public.ecr.aws/ubuntu/ubuntu:resolute@sha256:b9cc851925f944293bc482b65ac026c8aac7cb8deec319604f62bf1d4728a43f
 
 LABEL org.opencontainers.image.title="Trunk CLI on Ubuntu" \
       org.opencontainers.image.description="Containerized Trunk CLI tooling" \
